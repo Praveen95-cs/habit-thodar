@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://praveen95-cs.github.io/habit-thodar/sitemap.xml
