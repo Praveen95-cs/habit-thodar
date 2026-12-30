@@ -1,0 +1,8 @@
+# Never commit Android APK binaries into the repository
+*.apk
+*.aab
+
+# Local tooling and OS files
+.vercel
+.DS_Store
+Thumbs.db

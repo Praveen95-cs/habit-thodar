@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Habit Thodar</title>
+  <meta name="description" content="Privacy Policy for Habit Thodar. Your habits, proof photos, savings logs, and bedtime records stay locally on your device." />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="legal-body">
+  <header class="navbar scrolled">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Back to Habit Thodar Home">
+        <img src="assets/branding/app-icon.png" alt="Habit Thodar App Icon" class="brand-logo" width="36" height="36" />
+        <span class="brand-text">
+          <span class="brand-name">Habit <span class="brand-accent">Thodar</span></span>
+          <span class="brand-tamil" lang="ta">தொடர்</span>
+        </span>
+      </a>
+      <a href="index.html" class="btn btn-ghost btn-sm">Back to Website</a>
+    </div>
+  </header>
+
+  <main class="legal-main">
+    <div class="container legal-container">
+      <span class="section-eyebrow">Privacy &amp; Local Storage</span>
+      <h1>Privacy Policy</h1>
+      <p class="legal-updated">Habit Thodar • Offline-First Android Application</p>
+
+      <section class="legal-card">
+        <h2>1. Local-First Data Ownership</h2>
+        <p>
+          Habit Thodar is designed to operate completely offline without requiring user accounts, logins, or cloud servers. Your habits, daily and weekly check-ins, Streak Savers, Money Saver goals, Bedtime Tracker schedules, and settings are stored locally on your Android device.
+        </p>
+
+        <h2>2. Proof Photos &amp; Camera Permissions</h2>
+        <p>
+          If you enable proof-photo completion on a habit, Habit Thodar requests camera or photo-library access solely so you can attach local proof images. These images are saved in the application's private local storage directory and are never uploaded to external servers.
+        </p>
+
+        <h2>3. Local Notifications</h2>
+        <p>
+          Habit, Money Saver, and Bedtime reminders are scheduled locally on your device using Android's notification system. No external push-notification tracking servers are used.
+        </p>
+
+        <h2>4. Money Saver Information</h2>
+        <p>
+          Money Saver records manual savings targets and contributions that you enter yourself. Habit Thodar does not connect to banks, UPI apps, payment processors, or financial institutions.
+        </p>
+
+        <h2>5. Portable Backups</h2>
+        <p>
+          When you export a backup, Habit Thodar packages your data and local proof images into a portable ZIP archive that you choose where to save or share via your device's system share sheet.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year"></span> Habit Thodar. All rights reserved.</p>
+      <a href="index.html">Return to Home</a>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
