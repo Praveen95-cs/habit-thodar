@@ -16,17 +16,25 @@
     yearEl.textContent = String(new Date().getFullYear());
   }
 
-  /* -------------------- 2. STICKY NAVBAR & MOBILE MENU -------------------- */
+  /* -------------------- 2. STICKY NAVBAR, MOBILE MENU & BOTTOM DOCK -------------------- */
   const navbar = document.getElementById('navbar');
   const menuToggle = document.getElementById('mobile-menu-toggle');
   const mobileMenu = document.getElementById('mobile-menu');
+  const mobileDock = document.getElementById('mobile-sticky-dock');
+  const heroSection = document.getElementById('top');
+  const downloadSection = document.getElementById('download');
 
   function updateNavbarScroll() {
-    if (!navbar) return;
-    if (window.scrollY > 18) {
-      navbar.classList.add('scrolled');
-    } else {
-      navbar.classList.remove('scrolled');
+    if (navbar) {
+      navbar.classList.toggle('scrolled', window.scrollY > 18);
+    }
+    if (mobileDock && heroSection && downloadSection) {
+      const heroBottom = heroSection.getBoundingClientRect().bottom;
+      const dlTop = downloadSection.getBoundingClientRect().top;
+      const modalOpen = Boolean(document.querySelector('.modal-backdrop:not([hidden])'));
+      const showDock = heroBottom < 80 && dlTop > window.innerHeight * 0.72 && !modalOpen;
+      mobileDock.classList.toggle('visible', showDock);
+      mobileDock.setAttribute('aria-hidden', String(!showDock));
     }
   }
   window.addEventListener('scroll', updateNavbarScroll, { passive: true });
@@ -298,12 +306,10 @@
           <div>
             <div class="f1-name">${h.name}</div>
             <div class="f1-tags">
-              <span>${h.category}</span>
-              <span>•</span>
-              <span>${h.frequency}</span>
-              <span>•</span>
-              <span>🔔 ${h.reminder}</span>
-              ${h.proof ? `<span>• 📷 ${h.done ? 'Proof attached' : 'Proof required'}</span>` : ''}
+              <span class="f1-tag-pill">${h.category}</span>
+              <span class="f1-tag-pill">${h.frequency}</span>
+              <span class="f1-tag-pill">🔔 ${h.reminder}</span>
+              ${h.proof ? `<span class="f1-tag-pill f1-tag-proof">📷 ${h.done ? 'Proof attached' : 'Proof required'}</span>` : ''}
             </div>
           </div>
         </div>
@@ -593,15 +599,15 @@
     releaseChannelsEl.innerHTML = `
       <div class="channel-card">
         <div>
-          <strong>Direct Android APK • v${cfg.version}</strong>
-          <span>GitHub Release (${cfg.apkFilename || 'Habit.Thodar.apk'})</span>
+          <strong>Direct APK (v${cfg.version})</strong>
+          <span>${cfg.apkFilename || 'Habit.Thodar.apk'} via GitHub</span>
         </div>
         ${apkHtml}
       </div>
       <div class="channel-card">
         <div>
           <strong>Google Play Store</strong>
-          <span>Official store listing (coming soon)</span>
+          <span>Official store listing</span>
         </div>
         ${playHtml}
       </div>

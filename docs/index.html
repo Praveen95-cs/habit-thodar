@@ -170,11 +170,9 @@
           </div>
 
           <div class="hero-meta-strip">
-            <span>100% Offline</span>
-            <span aria-hidden="true">•</span>
-            <span>No Account Required</span>
-            <span aria-hidden="true">•</span>
-            <span>Local ZIP Backups</span>
+            <span class="meta-badge">100% Offline</span>
+            <span class="meta-badge">No Account Needed</span>
+            <span class="meta-badge">ZIP Backups</span>
           </div>
         </div>
 
@@ -182,6 +180,11 @@
         <div class="hero-visual reveal-item" data-delay="120">
           <div class="hero-orbit hero-orbit-outer" aria-hidden="true"></div>
           <div class="hero-orbit hero-orbit-inner" aria-hidden="true"></div>
+
+          <div class="mobile-live-cue">
+            <img src="assets/branding/mascot-logo.png" alt="" width="22" height="22" aria-hidden="true" />
+            <span>Interactive Preview — Tap a habit below</span>
+          </div>
 
           <!-- Floating Upper-Left Card -->
           <div class="floating-card floating-card-streak" aria-hidden="true">
@@ -346,6 +349,11 @@
           <p class="section-desc">
             Explore the five core screens of Habit Thodar. Select any device frame to open a larger interactive view.
           </p>
+        </div>
+
+        <div class="preview-swipe-hint" aria-hidden="true">
+          <span>Swipe screens</span>
+          <span class="swipe-arrow">→</span>
         </div>
 
         <div class="preview-grid" id="app-preview-grid">
@@ -1038,6 +1046,26 @@
       </div>
     </div>
   </footer>
+
+  <!-- ==================== MOBILE FLOATING DOWNLOAD DOCK ==================== -->
+  <div class="mobile-sticky-dock" id="mobile-sticky-dock" aria-hidden="true">
+    <div class="dock-brand">
+      <img src="assets/branding/app-icon.png" alt="" width="34" height="34" class="dock-icon" />
+      <div class="dock-text">
+        <strong>Habit Thodar</strong>
+        <span>Android APK • v1.0.0</span>
+      </div>
+    </div>
+    <a
+      href="https://github.com/Praveen95-cs/habit-thodar/releases/latest/download/Habit.Thodar.apk"
+      class="btn btn-primary btn-xs download-button"
+      target="_blank"
+      rel="noopener noreferrer"
+      download="Habit.Thodar.apk"
+    >
+      <span>Get APK</span>
+    </a>
+  </div>
 
   <!-- ==================== SCREEN PREVIEW LIGHTBOX MODAL ==================== -->
   <div class="modal-backdrop" id="preview-modal" role="dialog" aria-modal="true" aria-labelledby="preview-modal-title" hidden>
