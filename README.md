@@ -1,76 +1,121 @@
-﻿# Habit Thodar (தொடர்)
+# Habit Thodar
 
-**Small Habits. Continuous Growth.**
+### Small Habits. Continuous Growth.
 
-Habit Thodar is an offline-first Android habit-tracking application designed around **Thodar** (*தொடர்* — continuation and consistency), guided by **Thodar Buddy**, your blue-and-white notebook companion.
+**Habit Thodar** is a personal habit and lifestyle tracking application built to help individuals develop consistency, establish meaningful routines and make everyday progress towards their goals.
 
-- **Official Website (GitHub Pages):** https://praveen95-cs.github.io/habit-thodar/
-- **Latest Android APK (v1.0.0):** [Download `Habit.Thodar.apk`](https://github.com/Praveen95-cs/habit-thodar/releases/latest/download/Habit.Thodar.apk)
-- **GitHub Releases:** https://github.com/Praveen95-cs/habit-thodar/releases
+Building better habits is not about making drastic changes overnight. It is about taking small steps, repeating positive actions and staying consistent over time.
 
----
-
-## Download & Install on Android
-
-> **Note:** Android may request permission to install apps from unknown sources because `Habit.Thodar.apk` is distributed directly via GitHub Releases outside Google Play.
-
-1. Download **`Habit.Thodar.apk`** (`v1.0.0`) from the [latest release download link](https://github.com/Praveen95-cs/habit-thodar/releases/latest/download/Habit.Thodar.apk).
-2. Open the downloaded APK file on your Android device.
-3. Allow installation from this source if Android requests permission.
-4. Install and launch **Habit Thodar**.
+Habit Thodar brings everyday habit tracking, progress monitoring and personal accountability together in one simple experience.
 
 ---
 
-## Key Application Capabilities
+## About Habit Thodar
 
-- **Daily & Weekly Habit Tracking:** Create custom habits with icons, accent colors, categories, daily or custom weekly targets (1–7 days/week), local reminders, and optional local proof photos.
-- **Streak Booster & Streak Saver:** Track current and longest streaks with milestone achievements (`3`, `7`, `10`, `30`, `50`, and `100` days) and monthly Streak Saver protection—kept strictly separate from actual completion rates.
-- **Money Saver:** Set manual savings goals in `INR`, `USD`, `EUR`, or `GBP` on daily, weekly, or monthly schedules and record contributions manually on your device (does not connect to bank accounts).
-- **Bedtime Tracker:** Configure target bedtime, wake-up time, active weekdays, and wind-down reminders with overnight sleep duration calculation and weekly consistency tracking.
-- **Insights & Yearly Calendar Heatmap:** Inspect `7D`, `30D`, `90D`, and `1Y` trends alongside a monthly calendar and 52-week heatmap calculated strictly from actual completions.
-- **100% Offline & Portable Backups:** All habit data, proof photos, savings logs, and bedtime records stay locally on your device with no account required, plus portable ZIP backup export and restore.
-- **Android Home-Screen Widgets:** Designed for Daily Habit, Money Saver, and Bedtime widgets in native Android builds.
+Habit Thodar is designed to make personal growth easier to understand, track and maintain.
+
+The application provides a structured environment where users can create habits, record daily activities, monitor streaks and visualize their progress. From productivity and fitness routines to financial discipline and sleep management, Habit Thodar encourages a balanced approach to everyday improvement.
+
+Our goal is to make consistency a part of everyday life.
 
 ---
 
-## Repository Structure
+## Features
 
-```text
-habit-thodar/
-├── docs/                  # GitHub Pages static website build (served from main /docs)
-│   ├── index.html
-│   ├── privacy.html
-│   ├── terms.html
-│   ├── robots.txt
-│   ├── sitemap.xml
-│   ├── .nojekyll
-│   ├── assets/
-│   ├── css/
-│   └── js/
-├── website/               # Static website source + Vercel configuration (vercel.json)
-├── .gitignore
-└── README.md
-```
+### 01. Personalized Habit Management
+- Create habits based on individual goals and routines.
+- Organize and manage daily activities.
+- Track completed and pending habits.
+- Build a routine that fits your lifestyle.
 
-> APK binaries are hosted separately under **GitHub Releases** and are never committed to the Git tree (`*.apk` and `*.aab` are ignored in `.gitignore`).
+### 02. Streak and Consistency Tracking
+- Monitor consecutive days of habit completion.
+- Track personal consistency over time.
+- Maintain motivation through streak progress.
+- Use streak saver functionality to support habit continuity.
+
+### 03. Proof-Based Habit Tracking
+- Attach photos as proof of completed activities.
+- Maintain a visual history of personal achievements.
+- Build accountability through activity records.
+
+### 04. Calendar and Activity History
+- View habit completion through a calendar.
+- Review previous activity records.
+- Identify consistent and missed days.
+- Understand your habit-building patterns.
+
+### 05. Progress Analytics
+- Monitor overall habit performance.
+- Visualize completion trends.
+- Review individual habit progress.
+- Gain insights into personal consistency.
+
+### 06. Money Saver
+- Track personal savings goals.
+- Monitor saving progress.
+- Encourage regular saving behaviour.
+- Build better financial habits.
+
+### 07. Bedtime Tracker
+- Record bedtime routines.
+- Monitor sleep schedule consistency.
+- Build healthier nighttime habits.
+- Develop a more structured daily routine.
 
 ---
 
-## Website Deployment
+## Design Philosophy
 
-### GitHub Pages (`docs/`)
-1. Open **Settings → Pages** in `Praveen95-cs/habit-thodar`.
-2. Under **Build and deployment → Source**, choose **Deploy from a branch**.
-3. Select branch **`main`** and folder **`/docs`**, then click **Save**.
+Habit Thodar is designed around simplicity, clarity and consistency.
 
-### Vercel (`website/`)
-1. Import `Praveen95-cs/habit-thodar` in Vercel.
-2. Set **Framework Preset** to `Other` and **Root Directory** to `website`.
-3. Leave the build command empty and deploy.
+- **Simple Experience:** An intuitive interface that makes habit tracking easy.
+- **Meaningful Progress:** Focus on everyday improvements rather than perfection.
+- **Visual Motivation:** Clear progress indicators that encourage consistency.
+- **Personal Growth:** Tools that support better lifestyle and productivity habits.
 
 ---
 
-## Legal
+## Application Details
 
-- [Privacy Policy](docs/privacy.html)
-- [Terms and Conditions](docs/terms.html)
+| Specification | Details |
+|---|---|
+| Application Name | Habit Thodar |
+| Version | 1.0.0 |
+| Platform | Android |
+| Category | Productivity |
+| Application Type | Personal Habit Tracker |
+| Primary Purpose | Habit Building and Lifestyle Management |
+
+---
+
+## Download Application
+
+Start building better habits with Habit Thodar.
+
+**Current Release:** [Habit Thodar v1.0.0](https://github.com/Praveen95-cs/habit-thodar/releases/tag/v1.0.0)
+
+**[Download Android APK](https://github.com/Praveen95-cs/habit-thodar/releases/latest/download/Habit.Thodar.apk)**
+
+---
+
+## Our Vision
+
+We believe that small, consistent actions can create meaningful long-term change.
+
+Habit Thodar aims to become a simple everyday companion that helps people take control of their routines, stay accountable and make continuous progress towards a better version of themselves.
+
+---
+
+## Developer
+
+**Praveen Sathish**
+
+GitHub: [@Praveen95-cs](https://github.com/Praveen95-cs)
+
+---
+
+<p align="center">
+  <strong>HABIT THODAR</strong><br/>
+  Small Habits. Continuous Growth.
+</p>
