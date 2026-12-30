@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="css/styles.css?v=1.0.2" />
+  <link rel="stylesheet" href="css/styles.css?v=1.0.3" />
 
   <!-- Structured Data (without fake ratings or download counts) -->
   <script type="application/ld+json">
@@ -78,9 +78,12 @@
           target="_blank"
           rel="noopener noreferrer"
           download="Habit.Thodar.apk"
+          aria-label="Download Habit Thodar APK"
+          title="Download Habit Thodar APK"
         >
-          <span>Download App</span>
-          <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          <svg class="icon-svg icon-dl-mobile" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span class="nav-cta-label">Download App</span>
+          <svg class="icon-svg icon-dl-desktop" viewBox="0 0 24 24" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
         </a>
 
         <button
@@ -153,8 +156,8 @@
               rel="noopener noreferrer"
               download="Habit.Thodar.apk"
             >
-              <span>Download for Android</span>
-              <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+              <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span>Download APK <small class="cta-ver">v1.0.0</small></span>
             </a>
             <a href="#features" class="btn-inline-discover">
               <span>Explore Features</span>
@@ -181,9 +184,14 @@
           <div class="hero-orbit hero-orbit-outer" aria-hidden="true"></div>
           <div class="hero-orbit hero-orbit-inner" aria-hidden="true"></div>
 
-          <div class="mobile-live-cue">
-            <img src="assets/branding/mascot-logo.png" alt="" width="22" height="22" aria-hidden="true" />
-            <span>Interactive Preview — Tap a habit below</span>
+          <div class="mobile-hero-showcase-bar">
+            <div class="mobile-live-cue">
+              <img src="assets/mascot/default.png" alt="" width="28" height="28" aria-hidden="true" />
+              <div>
+                <strong>Interactive Live Preview</strong>
+                <span>Tap any habit inside to test</span>
+              </div>
+            </div>
           </div>
 
           <!-- Floating Upper-Left Card -->
@@ -1124,7 +1132,7 @@
     </div>
   </div>
 
-  <script src="js/data.js?v=1.0.2"></script>
-  <script src="js/app.js?v=1.0.2"></script>
+  <script src="js/data.js?v=1.0.3"></script>
+  <script src="js/app.js?v=1.0.3"></script>
 </body>
 </html>
